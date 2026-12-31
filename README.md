@@ -36,7 +36,7 @@ O projeto é estruturado como uma aplicação estática web, com separação cla
 - `data/cards-dados-e-ia.json` — baralho da disciplina de dados e IA
 - `data/cards-portugues.json` — baralho da disciplina de português
 - `data/cards-japones.json` — baralho da disciplina de japonês
-- `data/cards-contabilidade-auditoria.json` — baralho de contabilidade e auditoria
+- `data/cards-contabilidade-auditoria.json` — baralho de contabilidade e auditoria (Lei nº 6.404/1976, LC nº 105/2001, NBC TG 01, 04, 07, 15, 16, 18, 23, 25, 27, 31, 36, 46 e 48, ITG 09 e NBC TA 530)
 - `data/scores.json` — configuração de pontuação e persistência do progresso
 - `scripts/upload-to-gcs.ps1` — script de sincronização com o bucket no Google Cloud Storage
 
