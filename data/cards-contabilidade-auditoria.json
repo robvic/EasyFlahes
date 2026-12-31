@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "language": "pt-BR",
+  "cards": [
+    {
+      "id": "ca-001",
+      "topic": "Lei das S.A. — estrutura",
+      "type": "concept",
+      "question": "Como se divide o capital de uma sociedade anônima e qual é o limite da responsabilidade do acionista?",
+      "answer": "O capital divide-se em ações. A responsabilidade do acionista é limitada ao preço de emissão das ações subscritas ou adquiridas (Lei nº 6.404/1976, art. 1º).",
+      "source": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-002",
+      "topic": "Lei das S.A. — estrutura",
+      "type": "rule",
+      "question": "Quais formas de contribuição podem formar o capital social de uma companhia?",
+      "answer": "Dinheiro ou bens suscetíveis de avaliação em dinheiro (Lei nº 6.404/1976, art. 7º).",
+      "source": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-003",
+      "topic": "Lei das S.A. — estrutura",
+      "type": "procedure",
+      "question": "Como se avaliam os bens usados para formar o capital social?",
+      "answer": "A avaliação é feita por três peritos ou por empresa especializada, nomeados em assembleia-geral dos subscritores (Lei nº 6.404/1976, art. 8º).",
+      "source": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-004",
+      "topic": "Lei das S.A. — demonstrações",
+      "type": "list",
+      "question": "Quais demonstrações financeiras são previstas no art. 176 da Lei das S.A.?",
+      "answer": "Balanço patrimonial; demonstração dos lucros ou prejuízos acumulados; demonstração do resultado do exercício; demonstração dos fluxos de caixa; e, para companhia aberta, demonstração do valor adicionado.",
+      "source": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-005",
+      "topic": "Lei das S.A. — demonstrações",
+      "type": "rule",
+      "question": "Qual período comparativo deve acompanhar as demonstrações financeiras?",
+      "answer": "As demonstrações de cada exercício devem ser publicadas com a indicação dos valores correspondentes às demonstrações do exercício anterior (Lei nº 6.404/1976, art. 176, § 1º).",
+      "source": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-006",
+      "topic": "Lei das S.A. — demonstrações",
+      "type": "exception",
+      "question": "Qual companhia fechada está dispensada de elaborar e publicar a demonstração dos fluxos de caixa?",
+      "answer": "A companhia fechada cujo patrimônio líquido, na data do balanço, seja inferior a R$ 2.000.000,00 (Lei nº 6.404/1976, art. 176, § 6º).",
+      "source": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-007",
+      "topic": "Lei das S.A. — assembleia",
+      "type": "date",
+      "question": "Quando deve ocorrer anualmente a assembleia-geral ordinária?",
+      "answer": "Nos quatro primeiros meses seguintes ao término do exercício social (Lei nº 6.404/1976, art. 132).",
+      "source": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-008",
+      "topic": "Lei das S.A. — assembleia",
+      "type": "list",
+      "question": "O que a assembleia-geral ordinária deve deliberar?",
+      "answer": "Tomar as contas dos administradores e examinar, discutir e votar as demonstrações financeiras; deliberar sobre a destinação do lucro líquido e a distribuição de dividendos; e eleger administradores e membros do conselho fiscal, quando aplicável (Lei nº 6.404/1976, art. 132).",
+      "source": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-009",
+      "topic": "Lei das S.A. — assembleia",
+      "type": "date",
+      "question": "Com quanta antecedência os administradores devem informar que documentos estão à disposição dos acionistas para a assembleia ordinária?",
+      "answer": "Até um mês antes da data marcada para a assembleia-geral ordinária, devem comunicar a disponibilidade dos documentos previstos no art. 133, incluindo as demonstrações financeiras e, se houver, o parecer dos auditores independentes.",
+      "source": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-010",
+      "topic": "Lei das S.A. — assembleia",
+      "type": "date",
+      "question": "Com qual antecedência mínima os documentos do art. 133, ressalvadas as exceções legais, devem ser publicados?",
+      "answer": "Pelo menos cinco dias antes da data marcada para a assembleia-geral (Lei nº 6.404/1976, art. 133, § 3º).",
+      "source": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-011",
+      "topic": "Lei das S.A. — lucro e reservas",
+      "type": "procedure",
+      "question": "O que deve ser deduzido do resultado do exercício antes de qualquer participação?",
+      "answer": "Os prejuízos acumulados e a provisão para o Imposto sobre a Renda (Lei nº 6.404/1976, art. 189).",
+      "source": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-012",
+      "topic": "Lei das S.A. — lucro e reservas",
+      "type": "formula",
+      "question": "Como se constitui a reserva legal e qual é seu limite ordinário?",
+      "answer": "Destinam-se 5% do lucro líquido do exercício à reserva legal, antes de qualquer outra destinação, até que ela alcance 20% do capital social (Lei nº 6.404/1976, art. 193).",
+      "source": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-013",
+      "topic": "Lei das S.A. — lucro e reservas",
+      "type": "exception",
+      "question": "Quando a companhia pode deixar de constituir a reserva legal no exercício?",
+      "answer": "Quando o saldo da reserva legal, somado aos montantes das reservas de capital previstos no art. 182, § 1º, exceder 30% do capital social (Lei nº 6.404/1976, art. 193, § 1º).",
+      "source": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-014",
+      "topic": "Lei das S.A. — lucro e reservas",
+      "type": "rule",
+      "question": "Para que pode ser utilizada a reserva legal?",
+      "answer": "Somente para compensar prejuízos ou aumentar o capital social (Lei nº 6.404/1976, art. 193, § 2º).",
+      "source": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-015",
+      "topic": "Lei das S.A. — lucro e reservas",
+      "type": "formula",
+      "question": "Se o estatuto for omisso sobre o dividendo obrigatório, qual é a regra geral da Lei das S.A.?",
+      "answer": "O dividendo obrigatório corresponde a 50% do lucro líquido do exercício ajustado conforme o art. 202, inciso I, inclusive pelas deduções ou acréscimos referentes à reserva legal, à reserva para contingências e aos lucros a realizar.",
+      "source": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-016",
+      "topic": "LC nº 105/2001 — dever de sigilo",
+      "type": "rule",
+      "question": "Qual é a regra geral de sigilo imposta às instituições financeiras?",
+      "answer": "Devem conservar sigilo sobre suas operações ativas e passivas e sobre os serviços prestados (LC nº 105/2001, art. 1º).",
+      "source": "https://www2.camara.leg.br/legin/fed/leicom/2001/leicomplementar-105-10-janeiro-2001-355754-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-017",
+      "topic": "LC nº 105/2001 — dever de sigilo",
+      "type": "concept",
+      "question": "O dever de sigilo da LC nº 105/2001 também alcança o Banco Central?",
+      "answer": "Sim. O dever alcança o Banco Central do Brasil quanto às operações que realizar e às informações que obtiver no exercício de suas atribuições (art. 2º).",
+      "source": "https://www2.camara.leg.br/legin/fed/leicom/2001/leicomplementar-105-10-janeiro-2001-355754-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-018",
+      "topic": "LC nº 105/2001 — exceções ao sigilo",
+      "type": "exception",
+      "question": "Como a LC nº 105/2001 trata informações financeiras requisitadas pelo Poder Judiciário?",
+      "answer": "As informações ordenadas pelo Poder Judiciário são prestadas, mas seu caráter sigiloso deve ser preservado por acesso restrito às partes, que não podem usá-las para fins estranhos à lide (art. 3º).",
+      "source": "https://www2.camara.leg.br/legin/fed/leicom/2001/leicomplementar-105-10-janeiro-2001-355754-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-019",
+      "topic": "LC nº 105/2001 — exceções ao sigilo",
+      "type": "procedure",
+      "question": "Quais condições permitem que autoridades fiscais examinem registros de instituições financeiras?",
+      "answer": "Deve haver processo administrativo instaurado ou procedimento fiscal em curso, e o exame dos documentos, livros e registros deve ser considerado indispensável pela autoridade administrativa competente (art. 6º).",
+      "source": "https://www2.camara.leg.br/legin/fed/leicom/2001/leicomplementar-105-10-janeiro-2001-355754-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-020",
+      "topic": "LC nº 105/2001 — exceções ao sigilo",
+      "type": "list",
+      "question": "Quais operações são exemplos de operações financeiras abrangidas pela LC nº 105/2001?",
+      "answer": "Entre outras: depósitos à vista ou a prazo; pagamentos; ordens de crédito; contratos de mútuo; compra e venda de títulos; aplicações em fundos; operações com moeda estrangeira; transferências ao exterior; operações com ouro financeiro; e operações com cartão de crédito (art. 5º, § 1º).",
+      "source": "https://www2.camara.leg.br/legin/fed/leicom/2001/leicomplementar-105-10-janeiro-2001-355754-normaatualizada-pl.pdf"
+    },
+    {
+      "id": "ca-021",
+      "topic": "LC nº 105/2001 — sanções",
+      "type": "rule",
+      "question": "Qual é a consequência prevista para a quebra de sigilo fora das hipóteses autorizadas?",
+      "answer": "Constitui crime, sujeito a reclusão de um a quatro anos e multa, sem prejuízo de outras sanções cabíveis (LC nº 105/2001, art. 10).",
+      "source": "https://www2.camara.leg.br/legin/fed/leicom/2001/leicomplementar-105-10-janeiro-2001-355754-normaatualizada-pl.pdf"
+    }
+  ]
+}
