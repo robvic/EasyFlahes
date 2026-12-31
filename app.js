@@ -49,6 +49,12 @@ const SUBJECTS = [
     label: 'Contabilidade e Auditoria',
     eyebrow: 'CONTABILIDADE E AUDITORIA / DECK 04',
     dataFile: 'data/cards-contabilidade-auditoria.json'
+  },
+  {
+    id: 'legislacao-tributaria',
+    label: 'Legislação Tributária',
+    eyebrow: 'LEGISLAÇÃO TRIBUTÁRIA / DECK 05',
+    dataFile: 'data/cards-legislacao-tributaria.json'
   }
 ];
 
