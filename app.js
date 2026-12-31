@@ -43,8 +43,25 @@ const SUBJECTS = [
     label: 'Japonês',
     eyebrow: 'JAPONÊS / DECK 03',
     dataFile: 'data/cards-japones.json'
+  },
+  {
+    id: 'contabilidade-auditoria',
+    label: 'Contabilidade e Auditoria',
+    eyebrow: 'CONTABILIDADE E AUDITORIA / DECK 04',
+    dataFile: 'data/cards-contabilidade-auditoria.json'
   }
 ];
+
+const CARD_TYPE_LABELS = {
+  concept: 'Conceito',
+  code: 'Python',
+  formula: 'Fórmula',
+  rule: 'Regra',
+  date: 'Data',
+  list: 'Lista',
+  procedure: 'Procedimento',
+  exception: 'Exceção'
+};
 
 let allCards = [];
 let deck = [];
@@ -157,7 +174,7 @@ function renderCard() {
   renderLocalizedCardText(elements.answer, card.answer, card.answerDisplay);
   elements.topic.textContent = card.topic;
   elements.backTopic.textContent = card.topic;
-  elements.cardType.textContent = card.type === 'code' ? 'Python' : card.type === 'formula' ? 'Fórmula' : 'Conceito';
+  elements.cardType.textContent = CARD_TYPE_LABELS[card.type] ?? 'Conceito';
   elements.source.hidden = !card.source;
   elements.source.href = card.source ?? '#';
   elements.counter.textContent = `${currentIndex + 1} / ${deck.length}`;
