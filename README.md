@@ -38,6 +38,7 @@ O projeto é estruturado como uma aplicação estática web, com separação cla
 - `data/cards-japones.json` — baralho da disciplina de japonês
 - `data/cards-contabilidade-auditoria.json` — baralho de contabilidade e auditoria (Lei nº 6.404/1976, LC nº 105/2001, NBC TG 01, 04, 07, 15, 16, 18, 23, 25, 27, 31, 36, 46 e 48, ITG 09 e NBC TA 530)
 - `data/cards-legislacao-tributaria.json` — baralho de legislação tributária (direito tributário e previdenciário, tributos federais e legislação aduaneira)
+- `data/cards-direito-administrativo.json` — baralho de direito administrativo (Leis nº 8.112/1990, 8.429/1992, 9.784/1999, 11.107/2005, 12.527/2011, 13.709/2018 e 14.133/2021, mais tópicos teóricos; cards apenas doutrinários não têm `source`)
 - `data/scores.json` — configuração de pontuação e persistência do progresso
 - `scripts/upload-to-gcs.ps1` — script de sincronização com o bucket no Google Cloud Storage
 

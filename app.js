@@ -55,6 +55,12 @@ const SUBJECTS = [
     label: 'Legislação Tributária',
     eyebrow: 'LEGISLAÇÃO TRIBUTÁRIA / DECK 05',
     dataFile: 'data/cards-legislacao-tributaria.json'
+  },
+  {
+    id: 'direito-administrativo',
+    label: 'Direito Administrativo',
+    eyebrow: 'DIREITO ADMINISTRATIVO / DECK 06',
+    dataFile: 'data/cards-direito-administrativo.json'
   }
 ];
 
@@ -176,6 +182,7 @@ function renderCard() {
   elements.flashcard.classList.remove('flipped');
   elements.flashcard.setAttribute('aria-pressed', 'false');
   elements.ratings.classList.remove('visible');
+  elements.answer.parentElement.scrollTop = 0;
   renderLocalizedCardText(elements.question, card.question, card.questionDisplay);
   renderLocalizedCardText(elements.answer, card.answer, card.answerDisplay);
   elements.topic.textContent = card.topic;

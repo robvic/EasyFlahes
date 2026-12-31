@@ -213,7 +213,8 @@ h1 { margin: 0; font-size: clamp(27px, 4vw, 42px); line-height: 1.1; letter-spac
 .answer-content {
   flex: 1;
   display: grid;
-  align-content: center;
+  grid-auto-rows: max-content;
+  align-content: safe center;
   gap: 18px;
   max-width: 760px;
   overflow: auto;
@@ -256,6 +257,7 @@ h1 { margin: 0; font-size: clamp(27px, 4vw, 42px); line-height: 1.1; letter-spac
   text-decoration: none;
 }
 
+.source-link[hidden] { display: none; }
 .source-link:hover { color: white; }
 
 .rating-actions {
